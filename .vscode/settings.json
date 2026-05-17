@@ -1,0 +1,45 @@
+{
+  "cmake.configureSettings": {
+    "CMAKE_PREFIX_PATH": "D:/Qt/6.11.1/msvc2022_64"
+  },
+
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+
+  "cmake.debugConfig": {
+    "cwd": "${workspaceFolder}/build",
+    "environment": [
+      {
+        "name": "PATH",
+        "value": "D:\\Qt\\6.11.1\\msvc2022_64\\bin;${workspaceFolder}\\build;${workspaceFolder}\\third_party\\onnxruntime\\bin;${workspaceFolder}\\third_party\\opencv\\bin;${env:PATH}"
+      },
+      {
+        "name": "QML_IMPORT_PATH",
+        "value": "D:\\Qt\\6.11.1\\msvc2022_64\\qml"
+      },
+      {
+        "name": "QT_PLUGIN_PATH",
+        "value": "D:\\Qt\\6.11.1\\msvc2022_64\\plugins"
+      }
+    ]
+  },
+// }
+// {
+//   "cmake.configureSettings": {
+//     "CMAKE_PREFIX_PATH": "D:/Qt/6.11.1/msvc2022_64"
+//   },
+
+//   "cmake.buildDirectory": "${workspaceFolder}/build",
+
+  "qt-qml.qmlls.additionalImportPaths": [
+    "D:/Qt/6.11.1/msvc2022_64/qml",
+    "${workspaceFolder}/build"
+  ],
+
+  "qt-qml.qmlls.useQmlImportPathEnvVar": true,
+  "qt-qml.qmlls.useNoCMakeCalls": true,
+  "terminal.integrated.env.windows": {
+    "PATH": "D:\\Qt\\6.11.1\\msvc2022_64\\bin;${workspaceFolder}\\build;${workspaceFolder}\\third_party\\onnxruntime\\bin;${workspaceFolder}\\third_party\\opencv\\bin;${env:PATH}",
+    "QML_IMPORT_PATH": "D:\\Qt\\6.11.1\\msvc2022_64\\qml",
+    "QT_PLUGIN_PATH": "D:\\Qt\\6.11.1\\msvc2022_64\\plugins"
+  }
+}
